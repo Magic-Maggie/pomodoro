@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "Fun Pomodoro",
+  "version": "1.0",
+  "permissions": [
+    "storage",
+    "notifications",
+    "alarms"
+  ],
+  "background": {
+    "service_worker": "background/serviceworker.js"
+  },
+  "action": {
+    "default_popup": "popup/popup.html"
+  }
+}
